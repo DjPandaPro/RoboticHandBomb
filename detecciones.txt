@@ -1,0 +1,782 @@
+chair: 0.51
+bed: 0.50
+umbrella: 0.64
+umbrella: 0.54
+persona: 0.64
+oven: 0.54
+umbrella: 0.67
+persona: 0.53
+persona: 0.61
+persona: 0.69
+persona: 0.55
+persona: 0.67
+persona: 0.57
+bird: 0.65
+persona: 0.55
+persona: 0.63
+persona: 0.52
+persona: 0.60
+dining table: 0.53
+persona: 0.71
+persona: 0.53
+persona: 0.53
+persona: 0.65
+persona: 0.65
+umbrella: 0.63
+persona: 0.64
+umbrella: 0.68
+umbrella: 0.55
+persona: 0.53
+persona: 0.62
+umbrella: 0.56
+vase: 0.51
+persona: 0.68
+vase: 0.54
+umbrella: 0.50
+umbrella: 0.61
+persona: 0.66
+toilet: 0.52
+persona: 0.68
+dining table: 0.58
+handbag: 0.51
+persona: 0.51
+persona: 0.60
+clock: 0.53
+bicycle: 0.51
+dining table: 0.54
+umbrella: 0.74
+cat: 0.58
+persona: 0.52
+persona: 0.59
+persona: 0.59
+chair: 0.54
+persona: 0.53
+dining table: 0.59
+couch: 0.52
+umbrella: 0.74
+persona: 0.55
+dining table: 0.52
+scissors: 0.67
+umbrella: 0.74
+umbrella: 0.59
+traffic light: 0.56
+persona: 0.51
+traffic light: 0.51
+traffic light: 0.62
+dining table: 0.51
+umbrella: 0.69
+scissors: 0.58
+scissors: 0.63
+umbrella: 0.56
+scissors: 0.69
+umbrella: 0.54
+dining table: 0.52
+scissors: 0.72
+umbrella: 0.54
+scissors: 0.75
+scissors: 0.62
+traffic light: 0.50
+umbrella: 0.72
+scissors: 0.67
+umbrella: 0.56
+umbrella: 0.64
+umbrella: 0.56
+chair: 0.57
+couch: 0.51
+bicycle: 0.50
+chair: 0.60
+chair: 0.57
+chair: 0.55
+chair: 0.50
+chair: 0.58
+bicycle: 0.54
+chair: 0.56
+chair: 0.55
+chair: 0.55
+couch: 0.51
+bicycle: 0.53
+chair: 0.60
+chair: 0.58
+chair: 0.56
+potted plant: 0.51
+chair: 0.70
+potted plant: 0.50
+chair: 0.51
+chair: 0.51
+chair: 0.58
+chair: 0.54
+umbrella: 0.62
+umbrella: 0.50
+chair: 0.50
+clock: 0.59
+chair: 0.59
+chair: 0.56
+chair: 0.53
+chair: 0.52
+chair: 0.59
+chair: 0.50
+umbrella: 0.52
+chair: 0.57
+umbrella: 0.74
+umbrella: 0.55
+scissors: 0.55
+persona: 0.51
+umbrella: 0.55
+umbrella: 0.51
+persona: 0.62
+tv: 0.56
+persona: 0.54
+toothbrush: 0.68
+toothbrush: 0.57
+toothbrush: 0.51
+mouse: 0.55
+umbrella: 0.70
+persona: 0.57
+scissors: 0.71
+umbrella: 0.65
+scissors: 0.52
+umbrella: 0.69
+umbrella: 0.56
+persona: 0.52
+couch: 0.52
+chair: 0.59
+umbrella: 0.73
+persona: 0.67
+persona: 0.57
+persona: 0.57
+persona: 0.60
+scissors: 0.54
+scissors: 0.53
+persona: 0.59
+persona: 0.55
+cat: 0.71
+umbrella: 0.51
+persona: 0.56
+persona: 0.51
+skateboard: 0.67
+persona: 0.52
+suitcase: 0.59
+suitcase: 0.50
+persona: 0.64
+persona: 0.52
+persona: 0.51
+skateboard: 0.56
+suitcase: 0.55
+backpack: 0.53
+persona: 0.52
+persona: 0.50
+umbrella: 0.73
+cat: 0.63
+persona: 0.56
+persona: 0.60
+persona: 0.67
+persona: 0.53
+persona: 0.50
+persona: 0.64
+persona: 0.53
+persona: 0.57
+persona: 0.63
+persona: 0.57
+teddy bear: 0.54
+persona: 0.54
+persona: 0.53
+persona: 0.69
+persona: 0.54
+chair: 0.52
+persona: 0.65
+persona: 0.60
+persona: 0.52
+persona: 0.51
+persona: 0.62
+persona: 0.55
+persona: 0.64
+persona: 0.64
+umbrella: 0.53
+persona: 0.56
+persona: 0.54
+persona: 0.51
+umbrella: 0.61
+persona: 0.61
+persona: 0.51
+persona: 0.50
+persona: 0.62
+persona: 0.55
+persona: 0.55
+umbrella: 0.51
+persona: 0.57
+persona: 0.72
+hot dog: 0.53
+persona: 0.52
+chair: 0.55
+chair: 0.56
+persona: 0.55
+persona: 0.55
+persona: 0.54
+persona: 0.52
+keyboard: 0.53
+umbrella: 0.60
+umbrella: 0.52
+persona: 0.55
+persona: 0.59
+persona: 0.58
+persona: 0.50
+persona: 0.61
+persona: 0.54
+umbrella: 0.68
+persona: 0.58
+persona: 0.71
+tv: 0.63
+persona: 0.52
+knife: 0.55
+knife: 0.50
+persona: 0.58
+persona: 0.52
+umbrella: 0.73
+umbrella: 0.55
+umbrella: 0.68
+cat: 0.53
+cat: 0.65
+potted plant: 0.51
+umbrella: 0.55
+cat: 0.51
+umbrella: 0.70
+umbrella: 0.62
+persona: 0.50
+cat: 0.66
+umbrella: 0.73
+umbrella: 0.62
+umbrella: 0.59
+cat: 0.52
+skateboard: 0.51
+vase: 0.57
+cat: 0.62
+umbrella: 0.53
+umbrella: 0.53
+umbrella: 0.53
+carrot: 0.57
+carrot: 0.51
+umbrella: 0.61
+umbrella: 0.57
+umbrella: 0.62
+traffic light: 0.63
+traffic light: 0.54
+traffic light: 0.53
+umbrella: 0.75
+umbrella: 0.59
+cat: 0.64
+airplane: 0.55
+umbrella: 0.64
+scissors: 0.61
+umbrella: 0.56
+scissors: 0.52
+traffic light: 0.54
+traffic light: 0.50
+umbrella: 0.70
+vase: 0.54
+persona: 0.55
+cat: 0.69
+cat: 0.50
+umbrella: 0.72
+traffic light: 0.51
+persona: 0.56
+persona: 0.59
+cat: 0.65
+cat: 0.52
+tv: 0.52
+chair: 0.64
+chair: 0.52
+refrigerator: 0.50
+vase: 0.54
+cat: 0.51
+persona: 0.55
+persona: 0.59
+persona: 0.59
+persona: 0.58
+persona: 0.56
+persona: 0.51
+persona: 0.62
+persona: 0.60
+persona: 0.53
+persona: 0.55
+persona: 0.52
+persona: 0.58
+persona: 0.59
+dog: 0.66
+persona: 0.56
+persona: 0.54
+persona: 0.54
+persona: 0.52
+dog: 0.60
+persona: 0.57
+persona: 0.53
+persona: 0.66
+persona: 0.54
+persona: 0.57
+skateboard: 0.50
+mouse: 0.56
+skateboard: 0.54
+chair: 0.54
+persona: 0.51
+persona: 0.61
+persona: 0.56
+persona: 0.56
+cat: 0.59
+cat: 0.60
+dog: 0.50
+persona: 0.54
+persona: 0.54
+mouse: 0.54
+persona: 0.52
+traffic light: 0.53
+mouse: 0.53
+persona: 0.53
+remote: 0.52
+persona: 0.51
+backpack: 0.54
+persona: 0.57
+traffic light: 0.64
+traffic light: 0.58
+traffic light: 0.54
+traffic light: 0.52
+persona: 0.51
+persona: 0.53
+hot dog: 0.53
+persona: 0.52
+cat: 0.52
+dog: 0.52
+persona: 0.67
+persona: 0.65
+skateboard: 0.55
+persona: 0.71
+persona: 0.53
+persona: 0.63
+persona: 0.66
+persona: 0.52
+persona: 0.56
+persona: 0.53
+persona: 0.59
+persona: 0.51
+persona: 0.51
+persona: 0.55
+persona: 0.54
+persona: 0.65
+persona: 0.54
+persona: 0.58
+persona: 0.52
+persona: 0.52
+persona: 0.50
+persona: 0.50
+persona: 0.64
+persona: 0.65
+persona: 0.63
+persona: 0.58
+teddy bear: 0.57
+teddy bear: 0.66
+persona: 0.55
+teddy bear: 0.53
+teddy bear: 0.68
+persona: 0.59
+persona: 0.57
+teddy bear: 0.59
+persona: 0.53
+teddy bear: 0.64
+persona: 0.57
+persona: 0.59
+persona: 0.54
+teddy bear: 0.53
+persona: 0.64
+teddy bear: 0.53
+teddy bear: 0.59
+persona: 0.53
+persona: 0.52
+dog: 0.51
+teddy bear: 0.62
+dog: 0.52
+teddy bear: 0.75
+teddy bear: 0.69
+teddy bear: 0.51
+persona: 0.57
+teddy bear: 0.55
+teddy bear: 0.59
+persona: 0.58
+persona: 0.62
+teddy bear: 0.62
+persona: 0.59
+persona: 0.57
+persona: 0.63
+persona: 0.57
+persona: 0.66
+persona: 0.58
+persona: 0.69
+remote: 0.62
+teddy bear: 0.55
+teddy bear: 0.71
+teddy bear: 0.59
+teddy bear: 0.70
+teddy bear: 0.59
+persona: 0.59
+teddy bear: 0.53
+persona: 0.52
+persona: 0.61
+persona: 0.53
+persona: 0.52
+persona: 0.63
+persona: 0.57
+persona: 0.57
+persona: 0.57
+persona: 0.54
+persona: 0.67
+persona: 0.57
+persona: 0.52
+cat: 0.52
+persona: 0.71
+persona: 0.69
+persona: 0.70
+persona: 0.57
+persona: 0.57
+persona: 0.53
+persona: 0.51
+teddy bear: 0.50
+persona: 0.62
+persona: 0.57
+persona: 0.52
+persona: 0.51
+cat: 0.53
+persona: 0.55
+persona: 0.56
+persona: 0.55
+persona: 0.64
+persona: 0.63
+persona: 0.66
+persona: 0.65
+persona: 0.66
+persona: 0.59
+persona: 0.68
+persona: 0.67
+persona: 0.59
+persona: 0.54
+teddy bear: 0.59
+persona: 0.53
+persona: 0.51
+persona: 0.62
+persona: 0.54
+persona: 0.60
+persona: 0.50
+persona: 0.66
+teddy bear: 0.54
+persona: 0.50
+persona: 0.58
+persona: 0.55
+persona: 0.57
+teddy bear: 0.52
+persona: 0.52
+persona: 0.65
+persona: 0.59
+persona: 0.58
+teddy bear: 0.58
+persona: 0.58
+persona: 0.55
+persona: 0.54
+teddy bear: 0.61
+persona: 0.52
+persona: 0.63
+persona: 0.56
+teddy bear: 0.55
+persona: 0.50
+teddy bear: 0.64
+persona: 0.54
+persona: 0.52
+persona: 0.50
+persona: 0.60
+persona: 0.55
+persona: 0.51
+persona: 0.67
+persona: 0.61
+persona: 0.51
+persona: 0.51
+persona: 0.61
+persona: 0.62
+persona: 0.52
+teddy bear: 0.60
+persona: 0.58
+persona: 0.57
+persona: 0.51
+persona: 0.61
+persona: 0.52
+persona: 0.62
+backpack: 0.54
+persona: 0.64
+persona: 0.57
+persona: 0.52
+backpack: 0.62
+persona: 0.59
+backpack: 0.59
+persona: 0.60
+backpack: 0.55
+teddy bear: 0.50
+backpack: 0.55
+persona: 0.53
+persona: 0.60
+backpack: 0.58
+persona: 0.58
+backpack: 0.55
+persona: 0.63
+persona: 0.59
+persona: 0.58
+persona: 0.53
+persona: 0.66
+persona: 0.65
+persona: 0.57
+persona: 0.51
+persona: 0.67
+persona: 0.60
+persona: 0.58
+backpack: 0.53
+persona: 0.51
+persona: 0.64
+persona: 0.60
+persona: 0.59
+persona: 0.57
+persona: 0.53
+persona: 0.55
+persona: 0.54
+backpack: 0.54
+persona: 0.57
+persona: 0.56
+persona: 0.55
+persona: 0.54
+backpack: 0.53
+backpack: 0.61
+persona: 0.54
+backpack: 0.51
+persona: 0.50
+persona: 0.57
+persona: 0.54
+persona: 0.60
+persona: 0.59
+persona: 0.59
+persona: 0.55
+backpack: 0.52
+persona: 0.51
+persona: 0.62
+persona: 0.52
+persona: 0.64
+teddy bear: 0.57
+teddy bear: 0.66
+dog: 0.58
+persona: 0.53
+teddy bear: 0.72
+teddy bear: 0.68
+teddy bear: 0.75
+teddy bear: 0.78
+teddy bear: 0.67
+persona: 0.57
+teddy bear: 0.71
+persona: 0.51
+teddy bear: 0.73
+persona: 0.51
+teddy bear: 0.74
+teddy bear: 0.64
+dog: 0.55
+teddy bear: 0.66
+persona: 0.63
+teddy bear: 0.69
+persona: 0.53
+teddy bear: 0.71
+persona: 0.55
+teddy bear: 0.65
+persona: 0.60
+teddy bear: 0.71
+persona: 0.65
+teddy bear: 0.61
+teddy bear: 0.68
+persona: 0.51
+teddy bear: 0.77
+teddy bear: 0.68
+persona: 0.53
+persona: 0.64
+teddy bear: 0.61
+persona: 0.65
+teddy bear: 0.56
+teddy bear: 0.67
+persona: 0.58
+persona: 0.59
+teddy bear: 0.72
+persona: 0.53
+teddy bear: 0.70
+persona: 0.55
+teddy bear: 0.76
+persona: 0.50
+teddy bear: 0.70
+persona: 0.58
+persona: 0.61
+teddy bear: 0.61
+teddy bear: 0.60
+persona: 0.54
+teddy bear: 0.73
+teddy bear: 0.76
+persona: 0.51
+teddy bear: 0.75
+persona: 0.68
+persona: 0.73
+teddy bear: 0.73
+persona: 0.50
+teddy bear: 0.62
+persona: 0.58
+teddy bear: 0.65
+persona: 0.57
+teddy bear: 0.67
+persona: 0.54
+persona: 0.63
+teddy bear: 0.65
+persona: 0.59
+teddy bear: 0.69
+persona: 0.57
+teddy bear: 0.74
+persona: 0.63
+teddy bear: 0.60
+teddy bear: 0.70
+teddy bear: 0.76
+teddy bear: 0.70
+persona: 0.52
+teddy bear: 0.64
+persona: 0.53
+persona: 0.64
+teddy bear: 0.56
+teddy bear: 0.66
+persona: 0.53
+teddy bear: 0.74
+persona: 0.64
+persona: 0.73
+teddy bear: 0.54
+persona: 0.68
+persona: 0.63
+backpack: 0.56
+persona: 0.54
+teddy bear: 0.65
+persona: 0.59
+teddy bear: 0.65
+persona: 0.59
+teddy bear: 0.73
+persona: 0.52
+persona: 0.62
+teddy bear: 0.66
+persona: 0.58
+persona: 0.68
+persona: 0.71
+persona: 0.70
+persona: 0.53
+persona: 0.73
+persona: 0.60
+persona: 0.60
+teddy bear: 0.55
+teddy bear: 0.53
+persona: 0.60
+persona: 0.59
+traffic light: 0.55
+suitcase: 0.50
+chair: 0.57
+persona: 0.52
+persona: 0.68
+persona: 0.67
+persona: 0.76
+teddy bear: 0.69
+teddy bear: 0.61
+persona: 0.57
+dog: 0.56
+teddy bear: 0.75
+persona: 0.52
+teddy bear: 0.78
+teddy bear: 0.64
+persona: 0.64
+teddy bear: 0.68
+persona: 0.56
+teddy bear: 0.77
+teddy bear: 0.69
+teddy bear: 0.58
+persona: 0.57
+teddy bear: 0.63
+persona: 0.59
+persona: 0.61
+persona: 0.58
+teddy bear: 0.56
+teddy bear: 0.61
+dog: 0.51
+teddy bear: 0.59
+dog: 0.52
+dog: 0.53
+cat: 0.51
+teddy bear: 0.70
+teddy bear: 0.51
+dog: 0.51
+teddy bear: 0.68
+teddy bear: 0.53
+teddy bear: 0.56
+teddy bear: 0.59
+dog: 0.51
+persona: 0.56
+dog: 0.56
+teddy bear: 0.51
+persona: 0.55
+dog: 0.50
+persona: 0.50
+persona: 0.68
+cat: 0.60
+dog: 0.56
+cat: 0.60
+teddy bear: 0.53
+dog: 0.52
+cat: 0.58
+teddy bear: 0.53
+persona: 0.66
+cat: 0.59
+dog: 0.50
+cat: 0.61
+cat: 0.64
+dog: 0.50
+teddy bear: 0.56
+persona: 0.50
+cat: 0.66
+dog: 0.53
+cat: 0.55
+persona: 0.53
+teddy bear: 0.60
+dog: 0.52
+persona: 0.52
+persona: 0.72
+persona: 0.64
+teddy bear: 0.54
+persona: 0.63
+persona: 0.60
+persona: 0.57
+persona: 0.58
+teddy bear: 0.50
+teddy bear: 0.60
+teddy bear: 0.69
+cat: 0.64
+dog: 0.51
+cat: 0.65
+dog: 0.53
+dog: 0.61
+cat: 0.66
+dog: 0.52
+cat: 0.56
+teddy bear: 0.51
+cat: 0.60
+teddy bear: 0.54
+teddy bear: 0.61
+cat: 0.54
+dog: 0.50
+persona: 0.73
+persona: 0.54
+tie: 0.51
+persona: 0.53
+persona: 0.53
+persona: 0.62
+persona: 0.52
+persona: 0.50
+persona: 0.55
+persona: 0.61
+persona: 0.62
+persona: 0.63
+persona: 0.55
